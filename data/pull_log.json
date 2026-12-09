@@ -1,0 +1,18 @@
+{
+ "server_count": 1307617,
+ "pulled": 1307617,
+ "source": "https://services2.arcgis.com/HdTo6HJqh92wn4D8/ArcGIS/rest/services/Metro_Vendor_Payments_view/FeatureServer/0",
+ "fields": [
+  "Operating_Unit",
+  "Supplier_Number",
+  "Invoice_Number",
+  "Distribution_Amount",
+  "Invoice_Date",
+  "Payment_Date",
+  "Payment_Number",
+  "Check_Amount",
+  "Department_Name",
+  "Department_Number",
+  "FID"
+ ]
+}

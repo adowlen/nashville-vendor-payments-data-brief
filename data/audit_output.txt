@@ -1,0 +1,48 @@
+rows=1307617
+server_count=1307617
+columns=['Operating_Unit', 'Supplier_Number', 'Invoice_Number', 'Distribution_Amount', 'Invoice_Date', 'Payment_Date', 'Payment_Number', 'Check_Amount', 'Department_Name', 'Department_Number', 'FID']
+NULLS Operating_Unit=0 unique=2
+NULLS Supplier_Number=0 unique=19731
+NULLS Invoice_Number=0 unique=842844
+NULLS Distribution_Amount=0 unique=258037
+NULLS Invoice_Date=0 unique=2089
+NULLS Payment_Date=0 unique=877
+NULLS Payment_Number=0 unique=144560
+NULLS Check_Amount=0 unique=152548
+NULLS Department_Name=8 unique=68
+NULLS Department_Number=0 unique=64
+NULLS FID=0 unique=1307617
+DATE Invoice_Date: min=1991-03-03 00:00:00+00:00 max=2083-08-20 00:00:00+00:00 null=0
+DATE Payment_Date: min=2022-07-01 00:00:00+00:00 max=2025-12-31 00:00:00+00:00 null=0
+LAG days: n_both_dates=1307617 negative=57071 zero=10209 median=30.0 p90=59.0 max=11728.0 min=-21801.0
+AMOUNT Distribution_Amount: null=0 negative=20286 zero=690 positive=1286641 sum=12979556260.11 min=-18693077.28 max=65000000.0 median=200.0
+AMOUNT Check_Amount: null=0 negative=0 zero=256 positive=1307361 sum=135426372089.99 min=0.0 max=297666706.62 median=10845.2
+COUNTER Department_Name (full): [('MNPS', 647648), ('Administrative', 95511), ('Water and Sewer', 79378), ('General Services', 78118), ('Parks', 57666), ('Police', 50354), ('Public Library', 46354), ('Health', 30971), ('Metro Action Commission', 30621), ('Nashville Department of Transportation', 28166), ('Sheriff', 27666), ('Fire', 23477), ('Convention Center Authority', 12653), ('Information Technology Service', 10335), ('Social Services', 5488), ('Law', 5383), ('Employee Benefit Board', 4587), ('Finance', 4114), ('State Trial Courts', 3981), ('Public Defender', 3836), ('General Sessions Court', 3718), ('Office of Homeless Services', 3521), ('Juvenile Court', 3514), ('Planning Commission', 3513), ('Waste Services', 3411), ('Codes Administration', 3339), ('Board of Fair Commissioners', 3321), ('Municipal Auditorium', 2796), ('Department of Emergency Communications', 2596), ('Office of Family Safety', 2581), ("Farmer's Market", 2554), ('Assessor of Property', 2207), ('District Attorney', 2103), ('Arts Commission', 2068), ('MTA', 1821), ('Human Resources', 1499), ('County Clerk', 1494), ('Office of Emergency Management', 1311), ('Criminal Court Clerk', 1214), ('Historical Commission', 1142), ('Metropolitan Council', 979), ('Election Commission', 924), ("Mayor's Office", 920), ('Sports Authority', 902), ('Trustee', 873), ('Circuit Court Clerk', 843), ('Debt Service', 826), ('Metropolitan Clerk', 822), ('DES-District Energy System', 708), ('Clerk and Master - Chancery', 521), ('Beer Board', 494), ('Justice Integration Services', 474), ('Juvenile Court Clerk', 377), ('Human Relations Commission', 373), ('Default', 303), ('Community Review Board', 289), ('Internal Audit', 262), ('Register of Deeds', 181), ('Community Oversight Board', 153), ('Criminal Justice Planning', 126), ('MNPS Brick Church Middle', 81), ('Agricultural Extension', 77), ('General Hospital', 23), ('MNPS Paragon Mills Scratch Foundation Coding', 22), ('Industrial Development Board', 18), ('nan', 8), ('MDHA', 4), ('MNPS Shwab ReThink Nashville', 2), ('East Bank Development Authority', 2)]
+COUNTER Department_Number (full): [('80', 648064), ('1', 95448), ('65', 79378), ('10', 78118), ('40', 57666), ('31', 50354), ('39', 46354), ('38', 30971), ('75', 30621), ('42', 28166), ('30', 27666), ('32', 23477), ('71', 12653), ('14', 10335), ('37', 5488), ('6', 5383), ('12', 4650), ('15', 4114), ('28', 3981), ('21', 3836), ('27', 3718), ('53', 3521), ('26', 3514), ('7', 3513), ('72', 3411), ('33', 3339), ('62', 3321), ('61', 2796), ('91', 2596), ('51', 2581), ('60', 2554), ('16', 2207), ('19', 2103), ('41', 2068), ('78', 1821), ('8', 1499), ('18', 1494), ('49', 1311), ('24', 1214), ('11', 1142), ('2', 979), ('5', 924), ('4', 920), ('64', 902), ('17', 873), ('23', 843), ('90', 826), ('3', 822), ('68', 708), ('25', 521), ('34', 494), ('29', 474), ('22', 377), ('44', 373), ('54', 289), ('48', 262), ('9', 181), ('52', 153), ('47', 126), ('35', 77), ('67', 23), ('83', 18), ('77', 4), ('73', 2)]
+COUNTER Operating_Unit top60: [('METRO_GG', 658073), ('METRO_MNPS', 649544)]
+Operating_Unit cardinality=2
+Supplier_Number cardinality=19731 null=0
+COUNTER Supplier_Number top30: [('336', 77678), ('3422', 59300), ('21969', 48231), ('1010328', 45452), ('7841', 41029), ('4777', 39857), ('1002609', 39142), ('282', 39026), ('1004787', 33095), ('2074', 23489), ('1013891', 21019), ('214958', 14553), ('532', 14406), ('100007', 11940), ('388', 11586), ('1000405', 11580), ('5308', 10620), ('8505', 9693), ('216', 8828), ('12122', 7952), ('125', 6865), ('1450', 6569), ('1968', 6069), ('23084', 5605), ('1001129', 5598), ('6', 5450), ('1237', 5384), ('6571', 5271), ('4220', 5168), ('14367', 5114)]
+Invoice_Number cardinality=842844 null=0
+Payment_Number null=0 distinct=144560
+LINES PER Payment_Number: mean=9.0455 median=1.0 max=35329 payments_with_1_line=74392 payments_with_gt1_line=70168
+SUM Distribution_Amount (all rows)=12979556260.11
+SUM Check_Amount (all rows, naive)=135426372089.99
+SUM Check_Amount (one row per Payment_Number)=6891322919.86
+RATIO naive_check / distinct_check = 19.6517
+DIFF distinct_check - distribution = -6088233340.25 (-46.906 percent of distribution sum)
+Payment_Number groups where Check_Amount takes >1 distinct value=6253 of 144560
+PER-PAYMENT dist_sum vs Check_Amount: within_0.02=126592 of 144560 mismatch=17968 diff_median=0.0 diff_min=-1012390877.26 diff_max=8119068.07
+PER-PAYMENT examples largest abs diff: {1585: {'dist_sum': 1012570671.1, 'check': 179793.84, 'diff': -1012390877.26}, 2206: {'dist_sum': 292733597.32, 'check': 534516.91, 'diff': -292199080.40999997}, 797647: {'dist_sum': 247753842.96, 'check': 254934.32, 'diff': -247498908.64000002}, 197: {'dist_sum': 219967685.10999998, 'check': 2278307.38, 'diff': -217689377.73}, 216: {'dist_sum': 159010902.60999998, 'check': 500.0, 'diff': -159010402.60999998}}
+MATCHED-VS-EXCLUDED lag population: included n=1250546 median_dist=196.0 mean_dist=10343.89; excluded n=57071 median_dist=234.5 mean_dist=771.67 (excluded = missing either date or negative lag; excluded rows still count in all dollar totals)
+Rows with null Distribution_Amount excluded from dollar sums only: n=0
+PAYMENT KEY unit+paynum: groups=145284 distinct_check_sum=6949297646.65 dist_sum_within_0.02=126919 (87.4 percent of groups) max_lines=32569
+PAYMENT KEY paynum+paydate: groups=244995 distinct_check_sum=11527381244.39 dist_sum_within_0.02=219742 (89.7 percent of groups) max_lines=1700
+PAYMENT KEY unit+paynum+paydate: groups=250394 distinct_check_sum=11673696584.12 dist_sum_within_0.02=228922 (91.4 percent of groups) max_lines=1699
+Operating_Unit counter: Counter({'METRO_GG': 658073, 'METRO_MNPS': 649544})
+Invoice_Date years outside payment window: before 2022-07-01=34356 after 2025-12-31=190 (payment dates all fall 2022-07-01 to 2025-12-31; out-of-window invoice dates are as recorded in the service)
+LAG over 365 days rows=4441; median lag restricted to 0-365 days=30.0
+CONCLUSION: Payment_Number repeats across lines AND across payment dates (a single number carries up to 35,329 lines), so Check_Amount cannot be summed across rows on any simple key. Distribution_Amount is the spending basis for every dollar figure. Internal control: on a Payment_Number + Payment_Date basis, distribution lines sum to the recorded Check_Amount within $0.02 for about 90 percent of payment groups, consistent with distribution lines composing payments.
+BASIS DECISION RULE: if distinct-payment Check_Amount reconciles to Distribution_Amount sum per payment within tolerance on most payments, Distribution_Amount is the line-level spending basis and Check_Amount must never be summed across rows. build_stats states the basis for every figure.
+NUMERATOR/DENOMINATOR: every share is Distribution_Amount dollars over total Distribution_Amount dollars for the same stated population; lag medians are over rows with both dates and lag >= 0, counted at point of use.
+AUDIT PASS

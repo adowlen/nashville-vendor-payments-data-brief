@@ -1,0 +1,352 @@
+{
+ "dataset": "Metro Vendor Payments table (Metro_Vendor_Payments_view, ArcGIS FeatureServer layer 0, table Metro_Vendor_Payments_tbl), Metropolitan Government of Nashville and Davidson County",
+ "snapshot_date": "2026-12-09",
+ "rows": 1307617,
+ "server_count": 1307617,
+ "unit": "one row = one distribution line on a vendor payment record as published. A Payment_Number can carry multiple distribution lines. Supplier_Number is a number only; the service carries no supplier name field, so no supplier is named in this brief.",
+ "basis": "Distribution_Amount (per distribution line) is the spending basis for every dollar total and share in this brief. Check_Amount is recorded per payment and repeats across the lines sharing a Payment_Number, so Check_Amount is never summed across rows; it is summed only over one row per Payment_Number for the reconciliation in check_reconciliation.",
+ "total_distribution_dollars": 12979556260.11,
+ "distribution_amount": {
+  "null": 0,
+  "negative_rows": 20286,
+  "negative_dollars": -50792431.92,
+  "zero_rows": 690,
+  "median": 200.0,
+  "mean": 9926.11,
+  "max": 65000000.0,
+  "min": -18693077.28,
+  "negative_share_of_rows_pct": 1.551
+ },
+ "check_reconciliation": {
+  "sum_check_amount_all_rows_naive": 135426372089.99,
+  "sum_check_amount_distinct_payment_numbers": 6891322919.86,
+  "distinct_payment_numbers": 144560,
+  "payment_number_null_rows": 0,
+  "mean_lines_per_payment_number": 9.0455,
+  "payment_numbers_with_multiple_lines": 70168,
+  "max_lines_per_payment_number": 35329,
+  "note": "Payment_Number repeats across payment dates as well as across lines, so no Check_Amount sum is a spending total. On a Payment_Number + Payment_Date basis there are 244,995 groups; their one-row-per-group Check_Amount sum is 11,527,381,244.39 and distribution lines sum to the group Check_Amount within $0.02 for 219,742 groups (89.7 percent, audit). Distribution_Amount remains the basis for every dollar figure."
+ },
+ "operating_units": {
+  "distinct": 2,
+  "rows_by_unit": {
+   "METRO_GG": 658073,
+   "METRO_MNPS": 649544
+  },
+  "dollars_by_unit": {
+   "METRO_GG": 10025122776.12,
+   "METRO_MNPS": 2954433483.99
+  }
+ },
+ "invoice_date_anomalies": {
+  "invoice_dates_before_2022_07_01": 34356,
+  "invoice_dates_after_2025_12_31": 190,
+  "lag_over_365_days_rows": 4441,
+  "lag_median_0_to_365_days": 30.0
+ },
+ "date_ranges": {
+  "invoice_date_min": "1991-03-03 00:00:00+00:00",
+  "invoice_date_max": "2083-08-20 00:00:00+00:00",
+  "payment_date_min": "2022-07-01 00:00:00+00:00",
+  "payment_date_max": "2025-12-31 00:00:00+00:00",
+  "invoice_null": 0,
+  "payment_null": 0
+ },
+ "departments": {
+  "distinct_departments": 68,
+  "top10": [
+   {
+    "department": "MNPS",
+    "dollars": 3226006493.83,
+    "share_pct": 24.85,
+    "rows": 647648,
+    "lag_median_days": 30.0,
+    "lag_p90_days": 71.0,
+    "lag_n": 647601
+   },
+   {
+    "department": "Administrative",
+    "dollars": 2582575191.43,
+    "share_pct": 19.9,
+    "rows": 95511,
+    "lag_median_days": 12.0,
+    "lag_p90_days": 30.0,
+    "lag_n": 39034
+   },
+   {
+    "department": "Water and Sewer",
+    "dollars": 1751407519.18,
+    "share_pct": 13.49,
+    "rows": 79378,
+    "lag_median_days": 30.0,
+    "lag_p90_days": 71.0,
+    "lag_n": 79335
+   },
+   {
+    "department": "Employee Benefit Board",
+    "dollars": 1072805010.03,
+    "share_pct": 8.27,
+    "rows": 4587,
+    "lag_median_days": 0.0,
+    "lag_p90_days": 30.0,
+    "lag_n": 4567
+   },
+   {
+    "department": "Debt Service",
+    "dollars": 1040091577.63,
+    "share_pct": 8.01,
+    "rows": 826,
+    "lag_median_days": 18.0,
+    "lag_p90_days": 38.0,
+    "lag_n": 824
+   },
+   {
+    "department": "Nashville Department of Transportation",
+    "dollars": 498060018.73,
+    "share_pct": 3.84,
+    "rows": 28166,
+    "lag_median_days": 30.0,
+    "lag_p90_days": 78.0,
+    "lag_n": 28159
+   },
+   {
+    "department": "General Services",
+    "dollars": 322602159.31,
+    "share_pct": 2.49,
+    "rows": 78118,
+    "lag_median_days": 29.0,
+    "lag_p90_days": 33.0,
+    "lag_n": 78108
+   },
+   {
+    "department": "Convention Center Authority",
+    "dollars": 301202210.08,
+    "share_pct": 2.32,
+    "rows": 12653,
+    "lag_median_days": 23.0,
+    "lag_p90_days": 36.0,
+    "lag_n": 12645
+   },
+   {
+    "department": "Sports Authority",
+    "dollars": 267871224.41,
+    "share_pct": 2.06,
+    "rows": 902,
+    "lag_median_days": 28.0,
+    "lag_p90_days": 50.0,
+    "lag_n": 899
+   },
+   {
+    "department": "Parks",
+    "dollars": 256088269.47,
+    "share_pct": 1.97,
+    "rows": 57666,
+    "lag_median_days": 29.0,
+    "lag_p90_days": 46.0,
+    "lag_n": 57636
+   }
+  ],
+  "top3_share_pct": 58.25,
+  "top5_share_pct": 74.52,
+  "top10_share_pct": 87.2
+ },
+ "suppliers": {
+  "top10_dollars": 5220157581.69,
+  "top100_dollars": 9858411541.43,
+  "distinct_supplier_numbers": 19731,
+  "top10": [
+   {
+    "supplier_number": "1585",
+    "dollars": 1870200481.3,
+    "share_pct": 14.41,
+    "rows": 1382
+   },
+   {
+    "supplier_number": "2206",
+    "dollars": 877711351.07,
+    "share_pct": 6.76,
+    "rows": 1485
+   },
+   {
+    "supplier_number": "797647",
+    "dollars": 516126897.28,
+    "share_pct": 3.98,
+    "rows": 2904
+   },
+   {
+    "supplier_number": "216",
+    "dollars": 385338778.66,
+    "share_pct": 2.97,
+    "rows": 8828
+   },
+   {
+    "supplier_number": "6217",
+    "dollars": 325973797.61,
+    "share_pct": 2.51,
+    "rows": 253
+   },
+   {
+    "supplier_number": "282",
+    "dollars": 292038263.04,
+    "share_pct": 2.25,
+    "rows": 39026
+   },
+   {
+    "supplier_number": "7841",
+    "dollars": 270846852.53,
+    "share_pct": 2.09,
+    "rows": 41029
+   },
+   {
+    "supplier_number": "14922",
+    "dollars": 262811440.78,
+    "share_pct": 2.02,
+    "rows": 236
+   },
+   {
+    "supplier_number": "197",
+    "dollars": 244699178.93,
+    "share_pct": 1.89,
+    "rows": 679
+   },
+   {
+    "supplier_number": "2272",
+    "dollars": 174410540.49,
+    "share_pct": 1.34,
+    "rows": 490
+   }
+  ],
+  "top1_share_pct": 14.41,
+  "top10_share_pct": 40.22,
+  "top100_share_pct": 75.95,
+  "top10_count_share_of_suppliers_pct": 0.051,
+  "top100_count_share_of_suppliers_pct": 0.507
+ },
+ "fiscal_years_derived_from_payment_date": {
+  "2023": {
+   "rows": 351626,
+   "dollars": 3380057111.94,
+   "share_pct": 26.04
+  },
+  "2024": {
+   "rows": 379542,
+   "dollars": 3578479482.41,
+   "share_pct": 27.57
+  },
+  "2025": {
+   "rows": 384087,
+   "dollars": 3838879670.8,
+   "share_pct": 29.58
+  },
+  "2026": {
+   "rows": 192362,
+   "dollars": 2182139994.96,
+   "share_pct": 16.81
+  }
+ },
+ "lag_invoice_to_payment_days": {
+  "n_rows_both_dates_nonnegative_lag": 1250546,
+  "negative_lag_rows": 57071,
+  "missing_date_rows": 0,
+  "median": 30.0,
+  "p90": 61.0,
+  "mean": 38.1,
+  "by_top_departments": [
+   {
+    "department": "MNPS",
+    "dollars": 3226006493.83,
+    "share_pct": 24.85,
+    "rows": 647648,
+    "lag_median_days": 30.0,
+    "lag_p90_days": 71.0,
+    "lag_n": 647601
+   },
+   {
+    "department": "Administrative",
+    "dollars": 2582575191.43,
+    "share_pct": 19.9,
+    "rows": 95511,
+    "lag_median_days": 12.0,
+    "lag_p90_days": 30.0,
+    "lag_n": 39034
+   },
+   {
+    "department": "Water and Sewer",
+    "dollars": 1751407519.18,
+    "share_pct": 13.49,
+    "rows": 79378,
+    "lag_median_days": 30.0,
+    "lag_p90_days": 71.0,
+    "lag_n": 79335
+   },
+   {
+    "department": "Employee Benefit Board",
+    "dollars": 1072805010.03,
+    "share_pct": 8.27,
+    "rows": 4587,
+    "lag_median_days": 0.0,
+    "lag_p90_days": 30.0,
+    "lag_n": 4567
+   },
+   {
+    "department": "Debt Service",
+    "dollars": 1040091577.63,
+    "share_pct": 8.01,
+    "rows": 826,
+    "lag_median_days": 18.0,
+    "lag_p90_days": 38.0,
+    "lag_n": 824
+   },
+   {
+    "department": "Nashville Department of Transportation",
+    "dollars": 498060018.73,
+    "share_pct": 3.84,
+    "rows": 28166,
+    "lag_median_days": 30.0,
+    "lag_p90_days": 78.0,
+    "lag_n": 28159
+   },
+   {
+    "department": "General Services",
+    "dollars": 322602159.31,
+    "share_pct": 2.49,
+    "rows": 78118,
+    "lag_median_days": 29.0,
+    "lag_p90_days": 33.0,
+    "lag_n": 78108
+   },
+   {
+    "department": "Convention Center Authority",
+    "dollars": 301202210.08,
+    "share_pct": 2.32,
+    "rows": 12653,
+    "lag_median_days": 23.0,
+    "lag_p90_days": 36.0,
+    "lag_n": 12645
+   },
+   {
+    "department": "Sports Authority",
+    "dollars": 267871224.41,
+    "share_pct": 2.06,
+    "rows": 902,
+    "lag_median_days": 28.0,
+    "lag_p90_days": 50.0,
+    "lag_n": 899
+   },
+   {
+    "department": "Parks",
+    "dollars": 256088269.47,
+    "share_pct": 1.97,
+    "rows": 57666,
+    "lag_median_days": 29.0,
+    "lag_p90_days": 46.0,
+    "lag_n": 57636
+   }
+  ]
+ },
+ "human_scale_derived": {
+  "payment_date_span_days": 1279,
+  "total_distribution_per_day_over_span": 10148206.61,
+  "one_in_x_suppliers_top100_note": "Top 100 of 19731 supplier numbers"
+ }
+}

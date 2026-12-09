@@ -1,0 +1,23 @@
+{
+ "checks": {
+  "rows_match": true,
+  "total_distribution_close": true,
+  "top_department_match": true,
+  "supplier_count_match": true,
+  "top10_supplier_share_close": true,
+  "top100_supplier_share_close": true,
+  "distinct_check_sum_close": true,
+  "negative_rows_match": true,
+  "lag_median_close": true,
+  "lag_n_match": true
+ },
+ "all_pass": true,
+ "recomputed": {
+  "rows": 1307617,
+  "total_distribution": 12979556260.09,
+  "top_department": "MNPS",
+  "top_department_dollars": 3226006493.83,
+  "lag_median": 30.0,
+  "lag_n": 1250546
+ }
+}
